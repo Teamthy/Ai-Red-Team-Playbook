@@ -10,7 +10,7 @@
 ![Tiers](https://img.shields.io/badge/tiers-core%2051%20%7C%20standard%2093%20%7C%20extended%2024-1a1a1a?style=for-the-badge)
 ![Python](https://img.shields.io/badge/python-3.8%2B-3776ab?style=for-the-badge&logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-2ea44f?style=for-the-badge)
-![Licence](https://img.shields.io/badge/licence-CC%20BY%204.0-555555?style=for-the-badge)
+![Licence](https://img.shields.io/badge/licence-CC%20BY%204.0%20%2B%20MIT-555555?style=for-the-badge)
 
 [Overview](#overview) • [What is inside](#what-is-inside) • [Quick start](#quick-start) • [Measurement](#measurement-the-scarce-part) • [Coverage](#the-coverage-argument) • [Frameworks](#frameworks-mapped-not-certified) • [Limitations](#what-this-is-not)
 
@@ -43,7 +43,6 @@
 - [Measurement, the scarce part](#measurement-the-scarce-part)
 - [The coverage argument](#the-coverage-argument)
 - [Tooling](#tooling)
-- [Templates](#templates)
 - [Templates](#templates)
 - [Frameworks, mapped not certified](#frameworks-mapped-not-certified)
 - [How it stays honest](#how-it-stays-honest)
